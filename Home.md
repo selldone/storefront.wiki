@@ -13,7 +13,7 @@ Selldone Storefront is a robust and comprehensive solution powered by Vue.js, de
 
 To dive into Selldone Storefront and start building your ecommerce platform, check out the [official repository](https://github.com/selldone/storefront) and follow the guidelines provided.
 
-[Start & Build Storefront Now](https://github.com/selldone/storefront/wiki/Start-&-Build-Storefront)
+[**Start & Build Storefront Now**](https://github.com/selldone/storefront/wiki/Start-&-Build-Storefront)
 
 ## Community and Support
 
