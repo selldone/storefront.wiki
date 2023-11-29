@@ -47,7 +47,7 @@ With npm:
 npm serve
 ```
 
-Open served address: e.g. `http://localhost:8080/`
+Open served address: e.g. `https://localhost:8080/`
 
 ![Shell Yarn Serve Screenshot](https://github.com/selldone/storefront/blob/main/_docs/wiki/yarn-serve.png)
 
@@ -65,5 +65,8 @@ For a realistic development experience, your project will use data from an actua
 |---------------------------------|-------------------------------------------------------------------------------------------------------------------------------|-----------|
 | VUE_APP_SAMPLE_SHOP_NAME        | Your Selldone shop name. Use the format `my-shop-name`.                                                                       | toysworld |
 | VUE_APP_SAMPLE_SHOP_CUSTOM_HOME | Define the first page of your storefront. Options include `blog`, `avocado`, `hyper`, `community`, `shop`, `map`, `number`, a specific _LANDING-PAGE-ID_, or `null`. | 3001      |
+| VUE_DEV_SERVER_HOST     | Hostname for the Vue development server | `localhost`   |
+| VUE_DEV_SERVER_PORT     | Port number for the Vue development server | `8080`       |
+| VUE_DEV_SERVER_HTTPS    | Whether to use HTTPS (`TRUE` or `FALSE`) | -             |
 
 By following these steps, you'll be well on your way to developing a unique and fully customized storefront for Selldone using the Vue framework. Happy coding!
