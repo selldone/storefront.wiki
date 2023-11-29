@@ -1,5 +1,3 @@
-## Connect with Selldone
-
 - [Selldone Main Website](https://selldone.com)
 - [Selldone Global Presence](https://selldone.com/countries)
 - [Selldone Store Builder](https://selldone.com/store-builder)
