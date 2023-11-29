@@ -6,7 +6,7 @@ When it comes to building storefronts (or 'Layouts' as we call them in Selldone)
 
 The Selldone SDK opens up a world of possibilities for crafting a wide range of SaaS solutions, all without writing a single line of backend code. Imagine creating a subscription-based marketing analysis tool that lets users sell content through a user interface customized to their specific market. Or perhaps developing a platform that empowers entrepreneurs to sell training courses on their domain, utilizing your SaaS and a unique paywall interface—all powered by Selldone.
 
-### Case Study 1: Self-Hosting Your Web App [On your host]
+### Case Study 1: Self-Hosting Your Web App [On your server]
 
 Let's say I want to build a SaaS platform for market analysts and companies to sell their signals and content on their domain. My steps would be:
 
