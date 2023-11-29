@@ -4,6 +4,8 @@ Create a fully customized storefront for Selldone using the Storefront Project b
 
 ## Setting Up Your Development Environment
 
+### Step 0:  [Setting Up Development Environment](https://github.com/selldone/storefront/wiki/Setting-Up-Development-Environment)
+
 ### Step 1: Clone the Storefront Project
 
 First, clone the project to your local machine using the following command:
