@@ -2,6 +2,7 @@
 
 1. [**Start & Build Storefront**](https://github.com/selldone/storefront/wiki/Start-&-Build-Storefront)
 2. [**Develop on Live Website**](https://github.com/selldone/storefront/wiki/Develop-on-Live-Website)
+3. [**Deploy & Hosting**](https://github.com/selldone/storefront/wiki/Deploy-&-Hosting)
 
 ***
 ![Shell Yarn Setup Screenshot](https://github.com/selldone/storefront/blob/main/_docs/wiki/App-Icon-For-Integration.png)
