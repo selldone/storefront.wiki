@@ -1,9 +1,8 @@
+## Connect with Selldone
 
-| Explore Selldone Resources | Follow Us Online |
-| -------------------------- | ---------------- |
-| [Main Website](https://selldone.com) | [Twitter](https://twitter.com/SelldoneInc) |
-| [Global Presence](https://selldone.com/countries) | [YouTube Channel](https://www.youtube.com/@selldone) |
-| [Store Builder](https://selldone.com/store-builder) | |
-
-
+- [Selldone Main Website](https://selldone.com)
+- [Selldone Global Presence](https://selldone.com/countries)
+- [Selldone Store Builder](https://selldone.com/store-builder)
+- [Follow us on Twitter](https://twitter.com/SelldoneInc)
+- [Subscribe to our YouTube Channel](https://www.youtube.com/@selldone)
 
