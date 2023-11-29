@@ -9,11 +9,15 @@ Selldone Storefront is a robust and comprehensive solution powered by Vue.js, de
 - **Custom Ecommerce Development**: Tailored to meet specific needs, developers can utilize the open-source components provided by Selldone to create custom ecommerce platforms.
 - **Celebrating Business Uniqueness**: In a world teeming with commerce, Selldone Storefront honors the distinct narrative, ethos, and vision of every business, encouraging a fully-functional storefront that stands out.
 
+![Flowchart](flow-chart-of-layout-zero-to-deploy.png)
+
 ## Getting Started
 
 To dive into Selldone Storefront and start building your ecommerce platform, check out the [official repository](https://github.com/selldone/storefront) and follow the guidelines provided.
 
 ⚡ [**Start & Build Storefront Now**](https://github.com/selldone/storefront/wiki/Start-&-Build-Storefront)
+
+⚡ [**Develop on Live Website**](https://github.com/selldone/storefront/wiki/Develop-on-Live-Website)
 
 ## Community and Support
 
