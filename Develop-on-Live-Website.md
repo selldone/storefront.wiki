@@ -22,6 +22,8 @@ This guide provides instructions on how to test your development project on a li
 3. **Open Development Sidebar:**
    - Press `Ctrl + D` on your keyboard. This will open the development sidebar on your website.
 
+![Live website debug view screenshot](https://github.com/selldone/storefront/blob/main/_docs/wiki/dev-live.png)
+
 4. **Configure Development Server:**
    - In the sidebar, click on the **Settings** button located in the top right corner.
    - A settings panel will open.
