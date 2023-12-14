@@ -51,6 +51,8 @@ npm serve
 
 Open served address: e.g. `https://localhost:8080/`
 
+‼️ **Caution:** While serving over HTTPS, the browser may display an error page due to certificate issues. You can manually accept the certificate to proceed. In Firefox, for instance, you can verify and accept the certificate by clicking on the 'More' button and then verifying the certificate.
+
 ![Shell Yarn Serve Screenshot](https://github.com/selldone/storefront/blob/main/_docs/wiki/yarn-serve.png)
 
 ## Configuring Your Storefront
