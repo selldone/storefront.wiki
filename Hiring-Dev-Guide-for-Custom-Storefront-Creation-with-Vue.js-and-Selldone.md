@@ -43,6 +43,9 @@ Detailed Requirements:
 - Figma
 - InVision
 
+**▼ Sample design**
+
+![](https://raw.githubusercontent.com/selldone/storefront/main/_docs/wiki/subscription-box-sample-design.jpg)
 
 
 **Key Actions:**
