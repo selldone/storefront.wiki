@@ -3,10 +3,31 @@
 ## 1. Define the Storefront Requirements
 **Objective:** Begin by clarifying what your website should embody. Consider the specific needs and features of your layout. If, for instance, you're building a subscription-based membership site, concentrate on optimizing the appearance and functionality related to subscriptions. This focus allows you to disregard unnecessary elements like handling physical, virtual, file, and service product types and orders.
 
+
 **Key Actions:**
 - Determine the core features and functions your storefront must have.
 - Prioritize elements that align with your business model, such as subscription management for membership sites.
 - Document these requirements clearly to guide the development process.
+
+**▼ Sample note**
+```
+Target Audience: Individuals aged 25 to 50 years old, likely shopping for unique and thoughtful gifts.
+Core Features and Functions:
+•	Simple Navigation: Ensure the website is easy to navigate, allowing customers to find and purchase subscription boxes with minimal clicks.
+•	Home Page Item Selection: Enable customers to view and select subscription boxes directly from the home page. This feature should be prominent and intuitive.
+•	Focus on Gifts and Chocolates: Clearly categorize and describe each box's contents and themes, emphasizing their suitability for various ceremonies and celebrations.
+•	Large, Readable Fonts: Use large, clear fonts throughout the site to ensure that all text is easily readable, catering to a broad age range and enhancing user experience.
+•	Subscription Period Options: Offer a variety of subscription periods, including weekly, monthly, and yearly options. Each option should be clearly explained in terms of cost, contents, and delivery schedules.
+•	Visual Appeal: Incorporate high-quality images of the boxes and their contents, providing a visual taste of what customers will receive. These images should reflect the quality and allure of the products.
+•	Customer Testimonials: Feature reviews or testimonials from customers to build trust and provide real-world insights into the subscription experience.
+•	Secure Checkout: Implement a straightforward, secure checkout process with clear pricing, including any shipping costs or additional fees.
+Detailed Requirements:
+•	Homepage Layout: Design the homepage to immediately showcase the range of subscription boxes. Include sections for best sellers, new arrivals, and categories based on occasions or themes.
+•	Box Customization: Allow customers to personalize their subscription boxes by selecting preferences or adding special notes, enhancing the gift-giving experience.
+•	Mobile Responsiveness: Ensure the website is fully responsive and provides a seamless experience on both desktop and mobile devices.
+•	Customer Support: Provide easy access to customer support for inquiries about subscriptions, delivery, or products.
+
+```
 
 ## 2. Design the Storefront
 **Objective:** Before coding begins, create a comprehensive design for your website using UI design tools. Focus on essential pages that form the backbone of your online presence.
@@ -21,6 +42,8 @@
 - Sketch
 - Figma
 - InVision
+
+
 
 **Key Actions:**
 - Sketch out the user journey and how each page interacts with others.
