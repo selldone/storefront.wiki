@@ -43,15 +43,16 @@ Detailed Requirements:
 - Figma
 - InVision
 
-**▼ Sample design**
-
-![](https://raw.githubusercontent.com/selldone/storefront/main/_docs/wiki/subscription-box-sample-design.jpg)
-
 
 **Key Actions:**
 - Sketch out the user journey and how each page interacts with others.
 - Design a user interface that is intuitive and aligns with your brand.
 - Ensure the designs are responsive and adaptable to different screen sizes.
+
+**▼ Sample design**
+
+![](https://raw.githubusercontent.com/selldone/storefront/main/_docs/wiki/subscription-box-sample-design.jpg)
+
 
 ## 3. Hiring a Vue Developer
 **Objective:** Seek out a skilled Vue developer with a solid understanding of Vue.js and its ecosystem. The right candidate should have at least two years of experience and familiarity with component-based architecture.
