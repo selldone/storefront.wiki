@@ -39,7 +39,7 @@
 - Review their portfolio for similar projects.
 - Discuss their approach to using the Storefront SDK or full project as a base.
 
-#### 4. Local Development
+## 4. Local Development
 **Objective:** The developer should begin building the storefront on a local machine. This allows for rapid testing and iteration without affecting the live site.
 
 **Development Steps:**
