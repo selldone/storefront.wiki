@@ -66,6 +66,12 @@ Detailed Requirements:
 - Review their portfolio for similar projects.
 - Discuss their approach to using the Storefront SDK or full project as a base.
 
+**▼ IDE - I use IntelliJ **
+
+![](https://raw.githubusercontent.com/selldone/storefront/main/_docs/wiki/selldone-vue-development-ide.png)
+
+
+
 ## 4. Local Development
 **Objective:** The developer should begin building the storefront on a local machine. This allows for rapid testing and iteration without affecting the live site.
 
@@ -78,6 +84,14 @@ Detailed Requirements:
 - Regularly test features as they are developed.
 - Ensure the local development environment mirrors the production setup as closely as possible.
 
+**▼ Test on Local **
+
+![](https://raw.githubusercontent.com/selldone/storefront/main/_docs/wiki/yarn-serve.png)
+
+**▼ Test on Live Domain**
+
+![](https://raw.githubusercontent.com/selldone/storefront/main/_docs/wiki/dev-live.png)
+
 ## 5. Deployment
 **Objective:** Once development is complete, deploy the project to either Selldone or a self-hosted server.
 
@@ -88,5 +102,7 @@ Detailed Requirements:
 **Key Actions:**
 - Perform thorough testing before deployment to ensure all features work as intended.
 - Monitor the storefront closely post-deployment to quickly address any issues.
+
+
 
 By following these steps, you'll be well on your way to launching a custom storefront that leverages the power of Vue.js and integrates seamlessly with Selldone's commerce functionality. Remember, continuous testing and iteration are key to maintaining a successful online presence.
