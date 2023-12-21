@@ -10,6 +10,7 @@
 - Document these requirements clearly to guide the development process.
 
 **▼ Sample note**
+
 ```
 Target Audience: Individuals aged 25 to 50 years old, likely shopping for unique and thoughtful gifts.
 Core Features and Functions:
@@ -66,7 +67,8 @@ Detailed Requirements:
 - Review their portfolio for similar projects.
 - Discuss their approach to using the Storefront SDK or full project as a base.
 
-**▼ IDE - I use IntelliJ **
+
+**▼ IDE - I use IntelliJ**
 
 ![](https://raw.githubusercontent.com/selldone/storefront/main/_docs/wiki/selldone-vue-development-ide.png)
 
