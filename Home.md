@@ -1,30 +1,65 @@
-# Welcome to the Selldone Storefront Open Source Project!
+<img src="https://raw.githubusercontent.com/selldone/storefront/main/_docs/images/banner-storefront-app.jpg" alt="Selldone Storefront" width="100%">
 
-Selldone Storefront is a robust and comprehensive solution powered by Vue.js, designed for developers looking to build unique and fully-functional online storefronts. This project encapsulates a ready-to-build web app, providing the necessary tools and components for creating customized ecommerce platforms.
+# Selldone Storefront documentation
 
-## Features
+Welcome to the documentation of **Selldone Storefront**, the official open-source Vue 3 storefront for
+[Selldone®](https://selldone.com) shops. It is a ready-to-build web app that covers the whole customer journey,
+from landing pages to checkout, and the starting point for building your own **Layout**: a custom storefront that
+runs on Selldone's infrastructure while you own every pixel of the frontend.
 
-- **Comprehensive SDK**: Selldone offers a Software Development Kit (SDK) containing all essential components needed for online storefront creation and customer authentication.
-- **Ease of Use**: The design principle revolves around ease of use, enabling even those with minimal JavaScript and HTML experience to craft personalized online stores swiftly.
-- **Custom Ecommerce Development**: Tailored to meet specific needs, developers can utilize the open-source components provided by Selldone to create custom ecommerce platforms.
-- **Celebrating Business Uniqueness**: In a world teeming with commerce, Selldone Storefront honors the distinct narrative, ethos, and vision of every business, encouraging a fully-functional storefront that stands out.
+You build the frontend; Selldone runs the backend (products, orders, payments, shipping, customers, hosting, CDN
+and SSL). No backend code is required.
 
-![Flowchart](https://github.com/selldone/storefront/blob/main/_docs/wiki/flow-chart-of-layout-zero-to-deploy.png)
+## Start here
 
-## Getting Started
+| If you want to… | Read |
+|---|---|
+| Run the storefront on your computer in minutes | [Start & Build Storefront](Start-&-Build-Storefront) |
+| Install Node.js and Yarn first | [Setting Up Development Environment](Setting-Up-Development-Environment) |
+| Point the storefront at your own shop and brand | [Configuration](Configuration) |
+| Understand folders and naming | [Project Structure](Project-Structure) |
+| Test your code on a real, live website | [Develop on Live Website](Develop-on-Live-Website) |
+| Publish your Layout or host it yourself | [Deploy & Hosting](Deploy-&-Hosting) |
+| Let an AI coding agent redesign the storefront | [Customize with AI Agents](Customize-with-AI-Agents) |
+| Translate or localize the storefront | [Storefront Translation](Storefront-Translation) |
+| Plan a project and hire a Vue developer | [Hiring Guide](Hiring-Dev-Guide-for-Custom-Storefront-Creation-with-Vue.js-and-Selldone) |
+| Find answers to common problems | [FAQ](FAQ) |
 
-To dive into Selldone Storefront and start building your ecommerce platform, check out the [official repository](https://github.com/selldone/storefront) and follow the guidelines provided.
+## From zero to deployed
 
-⚡ [**Start & Build Storefront Now**](https://github.com/selldone/storefront/wiki/Start-&-Build-Storefront)
+![From zero to deployed: a Layout's lifecycle](https://raw.githubusercontent.com/selldone/storefront/main/_docs/wiki/flow-chart-of-layout-zero-to-deploy.png)
 
-⚡ [**Develop on Live Website**](https://github.com/selldone/storefront/wiki/Develop-on-Live-Website)
+1. **Clone** the project and run `setup` to fetch the Selldone modules.
+2. **Develop** locally against a live sample shop, or attach your dev server to a live website.
+3. **Customize** pages, components and design to match the brand.
+4. **Deploy** with the [Selldone CLI](https://github.com/selldone/cli) (`selldone`) and manage versions in the
+   [developer panel](https://selldone.com/developer/layouts).
 
-## Community and Support
+## What's inside
 
-Engage with the Selldone community, share your experiences, ask questions, and contribute to the project to make Selldone Storefront even better!
+- **Pages:** landing, listing and filters, product, comparison, basket and checkout, customer panel, blog,
+  community, map, FAQ, POS and more.
+- **Modules** (Git submodules): [Core](https://github.com/selldone/core),
+  [Storefront SDK](https://github.com/selldone/storefront-sdk), [Components](https://github.com/selldone/components),
+  [Community SDK](https://github.com/selldone/community-sdk), [Page Builder](https://github.com/selldone/pagebuilder)
+  and [Translate](https://github.com/selldone/translate).
+- **Stack:** Vue 3, Vite, Vuetify, Vue Router, Vuex and TypeScript.
 
-## Contribute
+## How it fits in the ecosystem
 
-Selldone Storefront is an open-source project. We encourage developers to contribute, ensuring the project stays robust, updated, and beneficial for everyone. Explore the [contribution guidelines](https://github.com/selldone/storefront/contribute) to learn more.
+<a href="https://github.com/selldone#ecosystem"><img src="https://raw.githubusercontent.com/selldone/.github/main/profile/assets/selldone-ecosystem.jpg" alt="Selldone open-source ecosystem" width="100%"></a>
 
-Join us in creating a robust platform for building unique and advanced storefronts with Selldone Storefront!
+The Storefront sits at the top of the Selldone open-source stack and combines all the lower layers into one app.
+
+## Related projects
+
+- [Selldone CLI](https://github.com/selldone/cli/wiki): deploy this storefront as a Layout.
+- [Storefront SDK](https://github.com/selldone/storefront-sdk/wiki): build a storefront from scratch in any framework.
+- [Components](https://github.com/selldone/components/wiki): the UI library this project is built on.
+- [Page Builder](https://github.com/selldone/pagebuilder/wiki): landing pages rendered by the storefront.
+- [Storefront Playground](https://github.com/selldone/storefront-playground/wiki): the smallest working SDK example.
+
+## Get a free shop
+
+You need a Selldone shop to develop against your own data. Registration is free for life, with no credit card
+required: [create your shop](https://selldone.com/onboarding).

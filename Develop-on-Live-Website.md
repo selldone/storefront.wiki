@@ -1,54 +1,42 @@
-# Testing Development Project on Real-World Website
+# Develop on Live Website
 
-This guide provides instructions on how to test your development project on a live website (e.g., `https://bigmart.me/`). This process allows you to see how the project performs in a real-world environment.
+Instead of only testing on `localhost`, you can attach your local development server to a **live Selldone website**
+(for example `https://bigmart.me/`). The live site then loads your local code, with real data, real domain and real
+integrations, and every change you save appears immediately. No backend code is needed.
+
+Detailed article: [How to develop a storefront on a live website with live updates (Vue + Vite + Selldone)](https://pajuhaan.medium.com/how-to-develop-a-storefront-on-a-live-website-with-live-updates-vue-vite-selldone-55099a330911)
 
 ## Prerequisites
 
-- Ensure you have `yarn` installed on your development machine.
-- Your project should be properly configured to run on a development server.
+- The project runs locally (see [Start & Build Storefront](Start-&-Build-Storefront)).
+- You can sign in to the live website you want to test on.
 
-## Steps to Test on Live Website
+## Steps
 
-1. **Start the Development Server:**
-   - Open your terminal.
-   - Navigate to your project directory.
-   - Run the command `yarn serve`.
-   - This will start the development server, typically at `localhost:8080`.
+1. **Start the development server.** In the project folder run `yarn serve` (or `npm run serve`). It usually runs at
+   `localhost:8080`.
+2. **Open the live website** in your browser, for example [https://bigmart.me/](https://bigmart.me/).
+3. **Open the development sidebar** by pressing <kbd>Ctrl</kbd> + <kbd>D</kbd>.
 
-2. **Access Your Live Website:**
-   - Open your web browser.
-   - Go to your live website, for example, [https://bigmart.me/](https://bigmart.me/).
+   ![Live website development sidebar](https://raw.githubusercontent.com/selldone/storefront/main/_docs/wiki/dev-live.png)
 
-3. **Open Development Sidebar:**
-   - Press `Ctrl + D` on your keyboard. This will open the development sidebar on your website.
+4. **Open the settings** with the **Settings** button in the top-right corner of the sidebar.
+5. **Enter your dev server** in the **Dev Server** field, for example `localhost:8080`, then click **Save**.
+6. **Test.** The live website now runs your local code. Edit, save and watch the page update.
 
-![Live website debug view screenshot](https://github.com/selldone/storefront/blob/main/_docs/wiki/dev-live.png)
+## Important notes
 
-4. **Configure Development Server:**
-   - In the sidebar, click on the **Settings** button located in the top right corner.
-   - A settings panel will open.
-
-5. **Enter Development Server Details:**
-   - Find the input labeled **Dev Server**.
-   - Enter your local development server's URL, for example, `localhost:8080`.
-   - Click the **Save** button to apply the changes.
-
-6. **Test Your Project:**
-   - Your live website will now interact with your local development server.
-   - Test the functionalities and features as required.
-
-## Important Notes
-
-- Ensure that your local development server is running whenever you are testing on the live website.
-- Changes made on your local development server will be reflected on the live website during this testing phase.
+- Keep your local dev server running while you test on the live website.
+- Changes you make on your local dev server are reflected on the live website during this testing phase.
 
 ## Troubleshooting
 
-If you encounter issues, verify that:
-- The development server URL is correctly entered.
-- Your local server is running and accessible.
-- Network configurations allow for communication between the live site and your local server.
+- **Nothing changes:** check the dev server URL and port, and that the server is running.
+- **Blocked or insecure content:** if the live site is HTTPS, run the dev server over HTTPS
+  (`VITE_APP_DEV_SERVER_HTTPS=TRUE`) and accept the local certificate once.
+- **Network errors:** make sure firewalls or proxies allow the browser to reach your local server.
 
----
+## Next steps
 
-Happy Testing!
+- [Deploy & Hosting](Deploy-&-Hosting)
+- [FAQ](FAQ)

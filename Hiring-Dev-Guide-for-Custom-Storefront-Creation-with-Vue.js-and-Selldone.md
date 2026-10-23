@@ -1,4 +1,7 @@
-# Guide to Vue Developer Role ⮕ Creating a Custom Storefront with Vue.js and Selldone
+# Hiring Guide: Custom Storefront with Vue.js and Selldone
+
+A practical plan for business owners and product managers who want a custom storefront: define what you need,
+design it, hire the right Vue developer, develop locally and deploy.
 
 ## 1. Define the Storefront Requirements
 **Objective:** Begin by clarifying what your website should embody. Consider the specific needs and features of your layout. If, for instance, you're building a subscription-based membership site, concentrate on optimizing the appearance and functionality related to subscriptions. This focus allows you to disregard unnecessary elements like handling physical, virtual, file, and service product types and orders.
@@ -86,7 +89,7 @@ Detailed Requirements:
 - Regularly test features as they are developed.
 - Ensure the local development environment mirrors the production setup as closely as possible.
 
-**▼ Test on Local **
+**▼ Test on local**
 
 ![](https://raw.githubusercontent.com/selldone/storefront/main/_docs/wiki/yarn-serve.png)
 
@@ -99,7 +102,7 @@ Detailed Requirements:
 
 **Deployment Options:**
 - **Selldone Deployment:** Follow the [deployment and hosting guide](https://github.com/selldone/storefront/wiki/Deploy-&-Hosting) for Selldone to ensure a smooth transition.
-- **Self-Hosted Servers:** A guide will be made available soon for those who prefer a self-hosted solution.
+- **Self-hosted servers:** see the self-hosting case study in [Deploy & Hosting](https://github.com/selldone/storefront/wiki/Deploy-&-Hosting).
 
 **Key Actions:**
 - Perform thorough testing before deployment to ensure all features work as intended.
@@ -108,3 +111,9 @@ Detailed Requirements:
 
 
 By following these steps, you'll be well on your way to launching a custom storefront that leverages the power of Vue.js and integrates seamlessly with Selldone's commerce functionality. Remember, continuous testing and iteration are key to maintaining a successful online presence.
+
+## Next steps
+
+- [Start & Build Storefront](Start-&-Build-Storefront)
+- [Develop on Live Website](Develop-on-Live-Website)
+- [Deploy & Hosting](Deploy-&-Hosting)

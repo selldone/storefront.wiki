@@ -1,36 +1,77 @@
-# Creating Storefronts with Selldone: A Guide to Your Hosting Options
+# Deploy & Hosting
 
-When it comes to building storefronts (or '**Layouts**' as we call them in Selldone), you have two primary options: self-hosting the Layout or hosting it directly on Selldone. Both choices offer ** complete whitelabel ** capabilities, ensuring your brand stays front and center. [_Note for enterprise license holders: you have the liberty to fully whitelabel your website. However, others are required to include Selldone's name and link as part of the copyright license._]
+On Selldone a custom storefront is called a **Layout**. You can publish your Layout on Selldone (serverless), or
+host the web app yourself. Both options are fully white-label, so your brand stays front and center.
 
-## Harnessing the Power of Selldone SDK for Innovative SaaS Solutions
+> Enterprise license holders can fully white-label their website. Everyone else must keep Selldone's name and link
+> as required by the license.
 
-The Selldone SDK opens up a world of possibilities for crafting a wide range of SaaS solutions, all without writing a single line of backend code. Imagine creating a subscription-based marketing analysis tool that lets users sell content through a user interface customized to their specific market. Or perhaps developing a platform that empowers entrepreneurs to sell training courses on their domain, utilizing your SaaS and a unique paywall interface—all powered by Selldone.
+## Option 1: Publish on Selldone with the CLI (recommended)
 
-### Case Study 1: Self-Hosting Your Web App [On your server]
+1. Set a unique `package` id, a `name` and a new `version` in `manifest.json`
+   (see [Configuration](Configuration#manifest-manifestjson)).
+2. Install the [Selldone CLI](https://github.com/selldone/cli):
 
-Let's say I want to build a SaaS platform for market analysts and companies to sell their signals and content on their domain. My steps would be:
+   ```shell
+   npm install -g selldone-cli
+   ```
 
-1. **Develop Storefront Layout:** Craft an application using Selldone Components/SDK [This Project].
-2. **Develop your company service:** Develop a website complete with a homepage and onboarding process [Your SaaS company website].
-3. **Implement monetization plans:** Set up my subscription plans with payment providers (like Stripe), write some code for selling subscriptions, and host your custom-designed web app [We will provide free samples].
-4. **Make money:** Now, users can subscribe to your service, link their Selldone shops, and start offering their services through it.
+3. Run it from the project folder and choose **Deploy**:
 
-![Self hosted app strategy](https://github.com/selldone/storefront/blob/main/_docs/wiki/selldone-saas-hosting-strategies-1.jpg)
+   ```shell
+   selldone
+   ```
 
-In this approach, you have direct control over billing your customers and the freedom to offer additional features. However, it also means you're responsible for managing domains and handling SSL certificates on your backend.
+   The CLI signs you in with OAuth2, builds the project, packages the build as a ZIP and uploads it as a new version
+   of your Layout.
 
-### Case Study 2: Hosting Your Web App on Selldone [ Server-less]
+   ![Running the selldone command](https://raw.githubusercontent.com/selldone/storefront/main/_docs/images/shell-selldone-command.png)
 
-For this scenario, my steps would be:
+4. Manage your Layouts and versions in the developer panel:
+   [selldone.com/developer/layouts](https://selldone.com/developer/layouts).
 
-1. **Develop Storefront Layout:** Develop a custom web app using Selldone Components/SDK [This Project].
-2. **Become an SD developer:** Sign up as a SaaS provider on Selldone and complete verification [ Available soon].
-3. **Publish:** Deploy my web app on Selldone and implement a subscription-based user fee or make it free for the public [ Available soon].
+Selldone takes care of hosting, domains, SSL certificates and the CDN. Full CLI documentation:
+[Selldone CLI wiki](https://github.com/selldone/cli/wiki).
 
-In this model, your primary role is to develop a frontend web app [Layout]. Selldone takes care of the technical aspects, including domain management, SSL certificates, and hosting the web app, allowing you to focus on crafting a captivating user experience.
+## Build SaaS products with the Selldone SDK
 
-![Server-less app strategy](https://github.com/selldone/storefront/blob/main/_docs/wiki/selldone-saas-hosting-strategies-2.jpg)
+The Selldone SDK lets you build many kinds of SaaS products without writing backend code. For example: a
+subscription-based marketing analysis tool that lets users sell content through a UI tailored to their market, or a
+platform where entrepreneurs sell training courses on their own domain behind your paywall, all powered by Selldone.
 
----
+### Case study 1: Self-hosting your web app (on your server)
 
-No matter which path you choose, Selldone provides the tools and flexibility to create a storefront that aligns perfectly with your vision and business needs.
+Say you build a SaaS platform where market analysts sell their signals and content on their own domains:
+
+1. **Develop the storefront Layout** with Selldone Components and SDKs (this project).
+2. **Develop your company site** with a home page and onboarding.
+3. **Implement monetization:** set up subscription plans with a payment provider (such as Stripe), sell
+   subscriptions and host your web app.
+4. **Grow:** users subscribe to your service, connect their Selldone shops and start offering their services.
+
+![Self-hosted app strategy](https://raw.githubusercontent.com/selldone/storefront/main/_docs/wiki/selldone-saas-hosting-strategies-1.jpg)
+
+You bill customers directly and can offer extra features, but you also manage domains and SSL certificates on your
+backend.
+
+### Case study 2: Hosting your web app on Selldone (serverless)
+
+1. **Develop the storefront Layout** with Selldone Components and SDKs (this project).
+2. **Become a Selldone developer:** sign up as a SaaS provider and complete verification.
+3. **Publish:** deploy the Layout on Selldone and sell it with a one-time price or a subscription, or offer it free.
+
+![Serverless app strategy](https://raw.githubusercontent.com/selldone/storefront/main/_docs/wiki/selldone-saas-hosting-strategies-2.jpg)
+
+Your job is the frontend experience. Selldone handles domains, SSL certificates and hosting.
+
+## Monetization
+
+You can earn income by building storefronts for specific verticals and publishing them on Selldone, either as a
+one-time purchase or as a subscription. For example, a storefront designed for influencers can be offered as a
+monthly subscription to influencers who sell on Selldone.
+
+## Next steps
+
+- [Selldone CLI wiki](https://github.com/selldone/cli/wiki)
+- [Customize with AI Agents](Customize-with-AI-Agents)
+- [FAQ](FAQ)

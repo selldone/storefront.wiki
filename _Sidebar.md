@@ -1,16 +1,31 @@
-## Quick Start Guide 
+### [Selldone Storefront](Home)
 
-1. [**Start & Build Storefront**](https://github.com/selldone/storefront/wiki/Start-&-Build-Storefront)
-2. [**Develop on Live Website**](https://github.com/selldone/storefront/wiki/Develop-on-Live-Website)
-3. [**Deploy & Hosting**](https://github.com/selldone/storefront/wiki/Deploy-&-Hosting)
+**Get started**
+- [Start & Build Storefront](Start-&-Build-Storefront)
+- [Setting Up Development Environment](Setting-Up-Development-Environment)
+- [Configuration](Configuration)
+- [Project Structure](Project-Structure)
 
-***
-![Shell Yarn Setup Screenshot](https://github.com/selldone/storefront/blob/main/_docs/wiki/App-Icon-For-Integration.png)
-🌟 **Join Selldone for Free – No Credit Card Required!**
+**Develop and ship**
+- [Develop on Live Website](Develop-on-Live-Website)
+- [Deploy & Hosting](Deploy-&-Hosting)
+- [Customize with AI Agents](Customize-with-AI-Agents)
+- [Storefront Translation](Storefront-Translation)
 
-Embark on your development journey with Selldone, where innovation meets simplicity. We're excited to offer **lifetime free registration** – no hidden fees, no credit card information needed. Just pure, unbridled creativity to bring your projects to life. Join our community of passionate developers today and start building something amazing!
+**Plan**
+- [Hiring Guide](Hiring-Dev-Guide-for-Custom-Storefront-Creation-with-Vue.js-and-Selldone)
+- [FAQ](FAQ)
 
-🔗 [**Register Lifetime Free**](https://selldone.com/onboarding) and transform your ideas into reality!
+**Ecosystem**
+- [Selldone CLI](https://github.com/selldone/cli/wiki)
+- [Storefront SDK](https://github.com/selldone/storefront-sdk/wiki)
+- [Backoffice SDK](https://github.com/selldone/backoffice-sdk/wiki)
+- [Components](https://github.com/selldone/components/wiki)
+- [Page Builder](https://github.com/selldone/pagebuilder/wiki)
+- [All repositories →](https://github.com/selldone)
 
-
-
+**Links**
+- [Repository](https://github.com/selldone/storefront)
+- [selldone.com](https://selldone.com)
+- [Developer panel](https://selldone.com/developer)
+- [Create a free shop](https://selldone.com/onboarding)

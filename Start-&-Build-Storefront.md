@@ -1,76 +1,88 @@
-# Guide to Getting Started with Storefront Project (Vue Framework) for Selldone
+# Start & Build Storefront
 
-Create a fully customized storefront for Selldone using the Storefront Project built on the Vue framework. Follow these simple steps to get started:
+This guide takes you from an empty folder to a running Selldone storefront that shows live data from a real shop.
+It takes about five minutes.
 
-## Setting Up Your Development Environment
+> **Video guide:** [Getting started with the Storefront project](https://youtu.be/UBwjxznQz0U)
 
-### Step 0:  [Setting Up Development Environment](https://github.com/selldone/storefront/wiki/Setting-Up-Development-Environment)
+## Step 0: Prepare your computer
 
-### Step 1: Clone the Storefront Project
+You need **Node.js** (LTS), **Git** and a package manager (**Yarn** or **npm**). If you don't have them yet, follow
+[Setting Up Development Environment](Setting-Up-Development-Environment).
 
-First, clone the project to your local machine using the following command:
+## Step 1: Clone the project
 
 ```shell
 gh repo clone selldone/storefront
+cd storefront
 ```
 
-### Step 2: Install Necessary Packages
+No GitHub CLI? Use `git clone https://github.com/selldone/storefront.git` instead.
 
-Next, install all the required packages. You can use either Yarn or npm as your package manager. 
+## Step 2: Install the Selldone modules and packages
 
-If you're using Yarn, run:
-
-```shell
-yarn install
-yarn setup
-```
-
-For npm, use:
-
-```shell
-npm install
-npm setup
-```
-![Shell Yarn Setup Screenshot](https://github.com/selldone/storefront/blob/main/_docs/wiki/shell-run-setup.png)
-
-### Step 3: Begin Development
-
-Now, you're ready to start developing your storefront. To launch the development server, use one of the following commands:
+The storefront uses the Selldone modules (Core, Storefront SDK, Components, Community SDK, Page Builder and
+Translate) as Git submodules. The `setup` script fetches them; then you install the remaining packages.
 
 With Yarn:
 
 ```shell
-yarn serve
+yarn setup
+yarn install --force
 ```
 
 With npm:
 
 ```shell
-npm serve
+npm run setup
+npm install --force
 ```
 
-Open served address: e.g. `https://localhost:8080/`
+![Running the setup script](https://raw.githubusercontent.com/selldone/storefront/main/_docs/wiki/shell-run-setup.png)
 
-‼️ **Caution:** While serving over HTTPS, the browser may display an error page due to certificate issues. You can manually accept the certificate to proceed. In Firefox, for instance, you can verify and accept the certificate by clicking on the 'More' button and then verifying the certificate.
+## Step 3: Start the development server
 
-![Shell Yarn Serve Screenshot](https://github.com/selldone/storefront/blob/main/_docs/wiki/yarn-serve.png)
+```shell
+yarn serve        # or: npm run serve
+```
 
-## Configuring Your Storefront
+Open the address printed in the terminal, for example `http://localhost:8080/`.
 
-### Manifest File (`manifest.json`)
+![Development server running](https://raw.githubusercontent.com/selldone/storefront/main/_docs/wiki/yarn-serve.png)
 
-To publish your storefront on Selldone and make it available for use, configure your layout settings in the `manifest.json` file. This step is crucial for personalizing and defining the structure of your storefront.
+> **HTTPS certificate warning.** When the dev server runs over HTTPS (`VITE_APP_DEV_SERVER_HTTPS=TRUE`), your
+> browser may show a certificate error for the local certificate. Accept the certificate manually to continue
+> (in Firefox: *Advanced → Accept the risk and continue*).
 
-### Test Environment (`.env` File)
+## Step 4: Point it at your shop
 
-For a realistic development experience, your project will use data from an actual Selldone store. To set this up, modify the `.env` file with the following variables:
+By default the project loads the sample shop `toysworld`. To use your own shop, edit `.env`:
 
-| Variable                        | Description                                                                                                                   | Example   |
-|---------------------------------|-------------------------------------------------------------------------------------------------------------------------------|-----------|
-| VUE_APP_SAMPLE_SHOP_NAME        | Your Selldone shop name. Use the format `my-shop-name`.                                                                       | toysworld |
-| VUE_APP_SAMPLE_SHOP_CUSTOM_HOME | Define the first page of your storefront. Options include `blog`, `avocado`, `hyper`, `community`, `shop`, `map`, `number`, a specific _LANDING-PAGE-ID_, or `null`. | 3001      |
-| VUE_DEV_SERVER_HOST     | Hostname for the Vue development server | `localhost`   |
-| VUE_DEV_SERVER_PORT     | Port number for the Vue development server | `8080`       |
-| VUE_DEV_SERVER_HTTPS    | Whether to use HTTPS (`TRUE` or `FALSE`) | -             |
+| Variable | Description | Example |
+|---|---|---|
+| `VITE_APP_SAMPLE_SHOP_NAME` | Your Selldone shop name, in the format `my-shop-name`. | `toysworld` |
+| `VITE_APP_SAMPLE_SHOP_CUSTOM_HOME` | First page: `blog`, `avocado`, `hyper`, `community`, `shop`, `map`, a landing page ID, or `null`. | `3001` |
+| `VITE_APP_DEV_SERVER_HOST` | Host name of the dev server. | `localhost` |
+| `VITE_APP_DEV_SERVER_PORT` | Port of the dev server. | `8080` |
+| `VITE_APP_DEV_SERVER_HTTPS` | Serve over HTTPS (`TRUE` or `FALSE`). | `FALSE` |
 
-By following these steps, you'll be well on your way to developing a unique and fully customized storefront for Selldone using the Vue framework. Happy coding!
+Restart the dev server after changing `.env`. All variables, theme colors and `index.html` meta tags are explained
+in [Configuration](Configuration).
+
+## Step 5: Name your Layout
+
+Before you publish, open `manifest.json` and give your Layout a unique `package` id and a `name`. Increase
+`version` every time you deploy. See [Configuration → Manifest](Configuration#manifest-manifestjson).
+
+## Keep the modules up to date
+
+```shell
+git submodule update --init --recursive --remote
+```
+
+## Next steps
+
+- [Project Structure](Project-Structure): find your way around the code.
+- [Develop on Live Website](Develop-on-Live-Website): test your code on a real domain.
+- [Deploy & Hosting](Deploy-&-Hosting): publish your Layout with the Selldone CLI.
+- [FAQ](FAQ): fix common setup problems.

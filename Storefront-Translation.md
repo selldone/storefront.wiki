@@ -1,18 +1,20 @@
 # Storefront Translation
 
- [Business OS by Selldone](https://selldone.com) represents the next evolution in e-commerce platforms, offering a
-user-friendly, visually-driven interface for creating and managing online stores. This innovative approach eliminates
-the need for coding or relying on themes and plugins, allowing users to effortlessly design and customize their
-storefronts with simple drag-and-drop functionality. This streamlined process enables business owners to concentrate on
-expanding their business without getting bogged down in technical complexities. Additionally, Selldone supports
-multi-language capabilities, providing an opportunity for users to create storefronts that cater to a diverse, global
-customer base with auto-translation features.
+The storefront is available in about 100 languages, including right-to-left scripts such as Arabic, Persian, Hebrew
+and Urdu. The language files in `lang/` come from [selldone/translate](https://github.com/selldone/translate), a
+community-driven project that also covers the merchant dashboard and backend messages (emails, invoices, errors).
 
-## How submit a change?
+Selldone also offers auto-translation for shop content, so merchants can serve a global audience from one
+storefront.
 
-**Community Volunteers ❤** _- Translation files of Selldone (Dashboards, Shops, Applications, ...)_
+## How to submit a correction
 
-Please submit corrections here: https://github.com/selldone/translate
+**English** is the original language of Selldone. To improve a translation:
+
+1. Open a pull request or an issue in [selldone/translate](https://github.com/selldone/translate), **or**
+2. Send the original and corrected text to [@SelldoneInc](https://x.com/SelldoneInc) or lang@selldone.com.
+
+Thank you to all community volunteers who help translate Selldone.
 
 ## Supported languages
 
@@ -139,5 +141,10 @@ Please double-check to ensure accuracy.
 "deposit-title" => "Dipòsit :amount :currency al compte :account_from.",
 ```
 
-View list of [Supported Countries and Payments
-](https://selldone.com/countries).
+See the list of [supported countries and payments](https://selldone.com/countries).
+
+## Next steps
+
+- [Translate repository](https://github.com/selldone/translate) and its [wiki](https://github.com/selldone/translate/wiki)
+- [Project Structure](Project-Structure): where the `lang/` files live
+- [Configuration](Configuration): default language and currency

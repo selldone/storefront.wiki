@@ -1,94 +1,93 @@
-# Selldone Storefront Environment Setup Guide
+# Setting Up Development Environment
 
-This guide provides step-by-step instructions on setting up your environment to build and run the Selldone Storefront Vue project. Follow these steps for Windows, Linux, macOS, and Ubuntu to ensure a smooth setup from zero to running `yarn serve`.
+This guide prepares a computer to build and run the Selldone Storefront, on Windows, macOS or Linux (Ubuntu). When
+you finish, you will be able to run `yarn serve` in the project.
 
 ## Prerequisites
 
-Before you begin, ensure you have administrative access to your computer and a stable internet connection for downloading necessary software.
+- Administrator access to your computer
+- A stable internet connection
+- A code editor (VS Code, WebStorm/IntelliJ IDEA, or similar)
 
 ## Step 1: Install Node.js
 
-Node.js is essential for running JavaScript on the server.
+Node.js runs the build tools (Vite) and the package manager.
 
-### Windows & macOS
+**Windows and macOS**
 
-1. Visit [Node.js Download Page](https://nodejs.org/en/download/).
-2. Download the installer for Windows or macOS.
-3. Run the installer and follow the prompts to install Node.js.
+1. Open the [Node.js download page](https://nodejs.org/en/download/).
+2. Download the **LTS** installer for your system.
+3. Run the installer and follow the prompts.
 
-### Linux/Ubuntu
-
-For Linux, particularly Ubuntu, you can install Node.js via the package manager:
+**Linux (Ubuntu)**
 
 ```bash
 sudo apt update
-sudo apt install nodejs
-sudo apt install npm
+sudo apt install nodejs npm
 ```
 
-## Step 2: Install Yarn
+> Distribution packages can be old. If `node -v` prints an old version, install the current LTS with
+> [nvm](https://github.com/nvm-sh/nvm) or from [nodejs.org](https://nodejs.org).
 
-Yarn is a package manager that doubles as project manager.
+## Step 2: Install Git
 
-### Windows
+Git is required to clone the project and its submodules. Download it from [git-scm.com](https://git-scm.com/downloads)
+(Windows and macOS), or on Ubuntu run `sudo apt install git`.
 
-For Windows, you can install Yarn through the installer:
+Optional: install the [GitHub CLI](https://cli.github.com/) to use `gh repo clone`.
 
-1. Visit [Yarn Download Page](https://classic.yarnpkg.com/en/docs/install/#windows-stable).
-2. Download and run the Yarn installer.
+## Step 3: Install Yarn (optional)
 
-### macOS
+You can use npm, which comes with Node.js, or Yarn.
 
-On macOS, you can use Homebrew:
+**Windows:** install via npm (`npm install --global yarn`) or with the
+[Yarn installer](https://classic.yarnpkg.com/en/docs/install/#windows-stable).
+
+**macOS**
 
 ```bash
 brew install yarn
 ```
 
-### Linux/Ubuntu
-
-For Ubuntu and other Linux distributions:
+**Linux (Ubuntu)**
 
 ```bash
 npm install --global yarn
 ```
 
-## Step 3: Clone Selldone Storefront Repository
-
-Clone the repository from GitHub:
+## Step 4: Clone the Selldone Storefront
 
 ```bash
 git clone https://github.com/selldone/storefront.git
 cd storefront
 ```
 
-## Step 4: Install Project Dependencies
-
-Navigate to your project directory and run:
+## Step 5: Install the modules and dependencies
 
 ```bash
-yarn install
-```
-Add modules and auto-config:
-```bash
-yarn setup
+yarn setup              # fetch the Selldone modules (Git submodules) and auto-configure
+yarn install --force    # install the remaining packages
 ```
 
-## Step 5: Run the Development Server
+With npm: `npm run setup` then `npm install --force`.
 
-Finally, start the development server with:
+## Step 6: Run the development server
 
 ```bash
-yarn serve
+yarn serve              # or: npm run serve
 ```
 
-The project should now be running locally, and you can access it via `localhost:8080` or the port provided in your terminal.
+The project is now running. Open the address shown in your terminal, for example `http://localhost:8080`.
 
 ## Troubleshooting
 
-- Ensure Node.js and Yarn are correctly installed by running `node -v` and `yarn -v`.
-- If you encounter any issues, check the official documentation of Node.js, Yarn, or the Selldone storefront GitHub repository.
+- Check the installation with `node -v`, `npm -v`, `git --version` and `yarn -v`.
+- If `setup` fails, make sure Git can reach GitHub (proxy or firewall settings).
+- If the dev server port is busy, set `VITE_APP_DEV_SERVER_PORT` in `.env`.
+- More answers in the [FAQ](FAQ).
 
-## Conclusion
+## Next steps
 
-You're now set up to develop with the Selldone Storefront Vue project. For further information or community support, refer to the Selldone documentation or GitHub repository. Happy coding!
+- [Start & Build Storefront](Start-&-Build-Storefront)
+- [Configuration](Configuration)
+- [Project Structure](Project-Structure)

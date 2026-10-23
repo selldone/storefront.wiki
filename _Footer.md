@@ -1,5 +1,1 @@
-[Selldone Main Website](https://selldone.com) ● 
-[Supported Countries and Payments](https://selldone.com/countries) ● 
-[Follow us on Twitter](https://twitter.com/SelldoneInc) ●
-[Subscribe to our YouTube Channel](https://www.youtube.com/@selldone)
-
+<sub>[Selldone® Business OS](https://selldone.com) · [Open-source ecosystem](https://github.com/selldone) · [storefront repository](https://github.com/selldone/storefront) · [Report an issue](https://github.com/selldone/storefront/issues) · [Security](mailto:security@selldone.com) · [YouTube](https://www.youtube.com/@selldone) · [X](https://x.com/SelldoneInc)</sub>
